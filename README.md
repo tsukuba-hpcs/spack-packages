@@ -17,6 +17,7 @@ spack repo add ./spack-packages
 - `pmemkv`
 - `libpmemobj-cpp`
 - `rdbench`
+- `unifyfs-tools` provides the `unifyfs-laminate` command using the UnifyFS API
 - `rocksdb-spdk` rocksdb with spdk integration
 - `libtraceevent`
 - `libtracefs`
