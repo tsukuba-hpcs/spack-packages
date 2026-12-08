@@ -1,0 +1,11 @@
+--- a/src/h5bench.py
++++ b/src/h5bench.py
+@@ -350,7 +350,7 @@
+             start = time.time()
+ 
+             # Define the output file (should be a .h5 file)
+-            file = '{}/{}'.format(self.directory, setup['file'])
++            file = os.path.join(self.directory, setup['file'])
+             configuration = setup['configuration']
+ 
+             # Disable any user-defined VOL connectors as we will be handling that

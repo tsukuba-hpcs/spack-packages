@@ -16,9 +16,17 @@ class H5bench(BuiltinH5bench):
     patch("e3sm-install-binary.patch", when="+e3sm")
     patch("e3sm-install-binary.patch", when="+all")
     patch("metadata-write-strategy.patch", when="+mdc_write_strategy")
+    patch("absolute-output-path.patch", when="@1.4 +absolute_output_path")
 
     variant(
         "mdc_write_strategy",
         default=False,
         description="Adds METADATA_WRITE_STRATEGY config support for HDF5 metadata cache writes",
+    )
+
+    variant(
+        "absolute_output_path",
+        default=False,
+        when="@1.4",
+        description="Preserve absolute output file paths in the benchmark wrapper",
     )
