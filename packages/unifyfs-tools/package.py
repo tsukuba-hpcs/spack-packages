@@ -8,6 +8,11 @@ class UnifyfsTools(Package):
     git = "git@github.com:tsukuba-hpcs/unifyfs-tools.git"
 
     version(
+        "0.1.1",
+        commit="3163af31c3efe1eff2939a2ff52f91a442b60ed8",
+    )
+
+    version(
         "0.1.0",
         commit="2f49a93ab7a945843597514479b63825f4e76e98",
     )
